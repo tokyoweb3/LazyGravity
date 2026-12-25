@@ -10,11 +10,11 @@ graph TD
     B -->|REST API| A
     B -->|Bot API| T
 
-    subgraph Local Environment (Your PC)
+    subgraph local ["Local Environment (Your PC)"]
         B -->|Platform Abstraction Layer| PA[PlatformAdapter]
         PA -->|CDP / WebSocket| C[Antigravity / AI Coding Agent]
         B -->|Read/Write| D[📁 Local Workspaces]
-        B -.->|Secure Storage| E[.env File (Local)]
+        B -.->|Secure Storage| E[".env File (Local)"]
         B -.->|Persist State| F[SQLite Database]
     end
 ```
