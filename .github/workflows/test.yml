@@ -23,4 +23,5 @@ jobs:
         cache: 'npm'
     - run: npm ci
     - run: npm run build
+    - run: npm run lint:mermaid
     - run: npm test
